@@ -1,0 +1,306 @@
+{
+  "chapterNames": {
+    "1": {
+      "ko": "자기소개",
+      "en": "Self-Introduction"
+    },
+    "2": {
+      "ko": "생활용품",
+      "en": "Daily Necessities"
+    },
+    "3": {
+      "ko": "위치와 장소",
+      "en": "Location and Places"
+    },
+    "4": {
+      "ko": "동작과 사물",
+      "en": "Actions and Objects"
+    },
+    "5": {
+      "ko": "날짜와 요일",
+      "en": "Date and Day of the Week"
+    },
+    "6": {
+      "ko": "하루 일과",
+      "en": "Daily Routine"
+    },
+    "7": {
+      "ko": "계절과 날씨",
+      "en": "Seasons and Weather"
+    },
+    "8": {
+      "ko": "가족과 친구",
+      "en": "Family and Friends"
+    },
+    "9": {
+      "ko": "음식 주문",
+      "en": "Ordering Food"
+    },
+    "10": {
+      "ko": "물건 구입",
+      "en": "Purchasing Goods"
+    },
+    "11": {
+      "ko": "집안일",
+      "en": "Housework"
+    },
+    "12": {
+      "ko": "대중교통",
+      "en": "Public Transportation"
+    },
+    "13": {
+      "ko": "주말 활동",
+      "en": "Weekend Activities"
+    },
+    "14": {
+      "ko": "길 찾기",
+      "en": "Finding the Way"
+    },
+    "15": {
+      "ko": "옷차림",
+      "en": "Clothing and Attire"
+    },
+    "16": {
+      "ko": "집 구하기",
+      "en": "Finding a House"
+    },
+    "17": {
+      "ko": "휴가",
+      "en": "Vacation"
+    },
+    "18": {
+      "ko": "취미",
+      "en": "Hobbies"
+    },
+    "19": {
+      "ko": "요리",
+      "en": "Cooking"
+    },
+    "20": {
+      "ko": "인터넷과 스마트폰",
+      "en": "Internet and Smartphone"
+    },
+    "21": {
+      "ko": "병원",
+      "en": "Hospital"
+    },
+    "22": {
+      "ko": "약국",
+      "en": "Pharmacy"
+    },
+    "23": {
+      "ko": "우체국",
+      "en": "Post Office"
+    },
+    "24": {
+      "ko": "은행",
+      "en": "Bank"
+    },
+    "25": {
+      "ko": "외국인 근로자 지원 기관",
+      "en": "Foreign Worker Support Center"
+    },
+    "26": {
+      "ko": "한국의 주거 문화와 음식 문화",
+      "en": "Korean Housing & Food Culture"
+    },
+    "27": {
+      "ko": "한국의 기념일",
+      "en": "Korean Anniversaries"
+    },
+    "28": {
+      "ko": "한국의 명절",
+      "en": "Korean Traditional Holidays"
+    },
+    "29": {
+      "ko": "한국의 예절",
+      "en": "Korean Etiquette"
+    },
+    "30": {
+      "ko": "한국의 대중문화",
+      "en": "Korean Popular Culture"
+    },
+    "31": {
+      "ko": "복장과 근무 태도",
+      "en": "Work Attire & Attitude"
+    },
+    "32": {
+      "ko": "회사 시설 이용",
+      "en": "Company Facilities Usage"
+    },
+    "33": {
+      "ko": "동료와의 관계",
+      "en": "Relationships with Colleagues"
+    },
+    "34": {
+      "ko": "성희롱 및 성추행 예방",
+      "en": "Prevention of Sexual Harassment"
+    },
+    "35": {
+      "ko": "작업장 관리",
+      "en": "Workplace Management"
+    },
+    "36": {
+      "ko": "출하 관리",
+      "en": "Shipment Management"
+    },
+    "37": {
+      "ko": "기계 가공",
+      "en": "Machining Operations"
+    },
+    "38": {
+      "ko": "기계 조립",
+      "en": "Machine Assembly"
+    },
+    "39": {
+      "ko": "금속 가공",
+      "en": "Metal Processing"
+    },
+    "40": {
+      "ko": "플라스틱 고무 성형",
+      "en": "Plastic & Rubber Molding"
+    },
+    "41": {
+      "ko": "섬유 제조",
+      "en": "Textile Manufacturing"
+    },
+    "42": {
+      "ko": "가구 제작",
+      "en": "Furniture Manufacturing"
+    },
+    "43": {
+      "ko": "건축 시공",
+      "en": "Building Construction"
+    },
+    "44": {
+      "ko": "토목 시공",
+      "en": "Civil Engineering Construction"
+    },
+    "45": {
+      "ko": "농작물 재배",
+      "en": "Crop Cultivation"
+    },
+    "46": {
+      "ko": "사육 관리",
+      "en": "Livestock Care & Management"
+    },
+    "47": {
+      "ko": "연안 어업과 양식",
+      "en": "Coastal Fishing & Aquaculture"
+    },
+    "48": {
+      "ko": "선체 건조",
+      "en": "Shipbuilding"
+    },
+    "49": {
+      "ko": "광물 자원 개발 생산",
+      "en": "Mineral Resource Development"
+    },
+    "50": {
+      "ko": "산림 자원 조성",
+      "en": "Forest Resource Development"
+    },
+    "51": {
+      "ko": "숙박 서비스",
+      "en": "Accommodation Services"
+    },
+    "52": {
+      "ko": "음식 조리",
+      "en": "Food Preparation & Cooking"
+    },
+    "53": {
+      "ko": "산업 안전 및 보건 표지",
+      "en": "Safety & Health Signs"
+    },
+    "54": {
+      "ko": "산업 안전 및 보건 수칙",
+      "en": "Safety & Health Rules"
+    },
+    "55": {
+      "ko": "산업 안전 및 위생 장비",
+      "en": "Safety & Sanitation Equipment"
+    },
+    "56": {
+      "ko": "산업 재해 및 응급 처치",
+      "en": "Workplace Accidents & First Aid"
+    },
+    "57": {
+      "ko": "고용허가제",
+      "en": "Employment Permit System (EPS)"
+    },
+    "58": {
+      "ko": "근로기준법",
+      "en": "Labor Standards Act"
+    },
+    "59": {
+      "ko": "출입국관리법",
+      "en": "Immigration Control Act"
+    },
+    "60": {
+      "ko": "근로자 보험",
+      "en": "Worker Insurance"
+    }
+  },
+  "motivationalMessages": {
+    "1": "Amazing start! You just introduced yourself to Korean vocabulary—every master begins with Chapter 1, and you are already on your way!",
+    "2": "Wonderful progress! Mastering daily necessities builds the foundation for everyday life in Korea. Keep this momentum going!",
+    "3": "Great sense of direction! Knowing locations and places helps you navigate Korea with confidence. Onward to the next chapter!",
+    "4": "Fantastic effort! Actions and objects bring your Korean sentences to life. You are building real speaking power every day!",
+    "5": "Way to go! You now know your dates and days of the week—consistency like yours turns daily practice into fluency!",
+    "6": "Brilliant work! From morning routines to evening rest, your Korean vocabulary now covers your whole day!",
+    "7": "Rain or shine, you showed up and finished! Talking about seasons and weather will spark great conversations anywhere.",
+    "8": "Heartwarming achievement! Words for family and friends are some of the most meaningful expressions in Korean.",
+    "9": "Delicious progress! Now you can order Korean food with confidence—your hard work is truly paying off!",
+    "10": "Double-digit milestone! Completing Chapter 10 proves your dedication. Shopping in Korean just got much easier for you!",
+    "11": "Clean sweep! Mastering housework vocabulary shows how committed you are to real-life Korean fluency.",
+    "12": "Next stop: fluency! With public transportation words unlocked, you are ready to travel across Korea smoothly.",
+    "13": "Awesome energy! You made time to study and conquered weekend activities—your future self will thank you for this!",
+    "14": "You never lose your way when you keep learning! Finding directions in Korean is now one of your superpowers.",
+    "15": "Stylish achievement! Quarter of the way through the 60 chapters—your vocabulary wardrobe is growing stronger every day!",
+    "16": "Home sweet home! Learning housing vocabulary brings you one big step closer to living comfortably in Korea.",
+    "17": "You earned a smile today! Vacation words mastered—keep packing your mind with valuable Korean expressions.",
+    "18": "Making learning your favorite habit! Exploring hobbies in Korean makes every study session feel lighter and brighter.",
+    "19": "Something great is cooking! You blended focus and effort to complete Chapter 19—keep stirring up that progress!",
+    "20": "Chapter 20 complete! One-third of the entire journey is behind you. Your persistence in digital & daily Korean is inspiring!",
+    "21": "Healthy mindset, strong results! Hospital vocabulary is vital knowledge, and you handled it like a champion.",
+    "22": "Right on prescription! Finishing the pharmacy chapter equips you with practical words that truly matter in real life.",
+    "23": "Signed, sealed, and mastered! Your steady pace through Chapter 23 shows remarkable focus and discipline.",
+    "24": "Rich in knowledge! Banking vocabulary can be tricky, yet you powered through every single word. Bravo!",
+    "25": "Impressive milestone! You now know key support resources too—halfway to 50 and climbing strong!",
+    "26": "Cultural mastery in motion! Understanding Korean housing and food traditions deepens your connection to the language.",
+    "27": "Worth celebrating! Every chapter you complete is its own anniversary of growth and perseverance.",
+    "28": "Festive job! Traditional holiday vocabulary connects you to the heart of Korean heritage. Keep shining!",
+    "29": "Polite, respectful, and unstoppable! Korean etiquette words are essential, and you mastered them with grace.",
+    "30": "Halfway Legend! You completed all 30 chapters of Book 1! Take pride in how far your Korean skills have come!",
+    "31": "Welcome to Book 2! Stepping into workplace attire and attitude proves you are ready for professional Korean!",
+    "32": "Smooth operator! Mastering company facility terms prepares you to feel right at home in any workplace.",
+    "33": "Team player! Building vocabulary for relationships with colleagues will help you create harmony wherever you work.",
+    "34": "Respectful and informed! Completing Chapter 34 shows maturity and readiness for safe, respectful workplaces.",
+    "35": "Well-organized mind! Workplace management vocabulary is now yours—your discipline sets you apart.",
+    "36": "Delivered with excellence! Finishing shipment management proves you can handle specialized Korean terms with ease.",
+    "37": "Precision performance! Machining vocabulary is technical and tough, and you conquered every card like a pro!",
+    "38": "All the pieces fit together! Completing machine assembly shows how steadily your vocabulary is locking into place.",
+    "39": "Strong as steel! Your determination forged through metal processing terms without slowing down.",
+    "40": "Chapter 40 conquered! Two-thirds of the entire course complete—your resilience is shaping a brighter future!",
+    "41": "Woven with effort! Thread by thread, word by word, you are crafting rock-solid Korean mastery.",
+    "42": "Built to last! Just like fine craftsmanship, your daily flashcard habit is creating something truly valuable.",
+    "43": "Sky-high progress! With building construction vocabulary complete, your Korean foundation is stronger than ever.",
+    "44": "Bridging the gap to fluency! Civil engineering terms mastered—nothing can stand in the way of your goals.",
+    "45": "Look at how your knowledge is growing! Every flashcard you study plants seeds for bigger opportunities ahead.",
+    "46": "Caring and consistent! Completing Chapter 46 shows you never shy away from learning new fields of Korean.",
+    "47": "Smooth sailing! You dove deep into coastal and aquaculture vocabulary and surfaced victorious!",
+    "48": "Full steam ahead! Mastering shipbuilding terms means you are ready to tackle even the most complex Korean words.",
+    "49": "You struck gold today! Mining and resource vocabulary unlocked—only 11 chapters remain to the summit!",
+    "50": "Golden 50! Fifty chapters completed! Like planting a forest, your daily patience has grown into towering confidence!",
+    "51": "Five-star dedication! Hospitality and accommodation terms mastered—your warmth and effort shine through.",
+    "52": "Master chef of Korean words! Commercial cooking vocabulary is complete, and your skills are seasoned to perfection.",
+    "53": "Sharp eyes and sharper focus! Knowing safety and health signs protects both you and everyone around you.",
+    "54": "Safety first, excellence always! Completing health and safety rules proves how seriously you value true preparedness.",
+    "55": "Fully equipped for success! With safety gear vocabulary unlocked, you are unstoppable in the final stretch!",
+    "56": "Prepared and courageous! First-aid vocabulary is crucial life knowledge—well done mastering every word!",
+    "57": "Empowering achievement! Understanding EPS terminology opens real doors and gives you confidence for the future.",
+    "58": "Knowledge is power! Completing the Labor Standards chapter equips you with clarity, rights, and confidence.",
+    "59": "One step from the summit! Finishing Immigration Control vocabulary proves your grit—Chapter 60 awaits!",
+    "60": "Grand Champion! All 60 Chapters Completed! From Chapter 1 to 60, your dedication, courage, and hard work made this victory yours!"
+  }
+}

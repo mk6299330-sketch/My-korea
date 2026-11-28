@@ -1,0 +1,562 @@
+{
+  "consonants": [
+    {
+      "letter": "ㄱ",
+      "name": "기역 (gi-yeok)",
+      "romanization": "gi-yeok",
+      "soundDescription": "Like \"g\" in go at start, like \"k\" at end",
+      "exampleWord": "가방",
+      "exampleRoman": "gabang",
+      "exampleMeaning": "Bag",
+      "iconEmoji": "🎒"
+    },
+    {
+      "letter": "ㄴ",
+      "name": "니은 (ni-eun)",
+      "romanization": "ni-eun",
+      "soundDescription": "Like \"n\" in nose",
+      "exampleWord": "나무",
+      "exampleRoman": "namu",
+      "exampleMeaning": "Tree",
+      "iconEmoji": "🌳"
+    },
+    {
+      "letter": "ㄷ",
+      "name": "디귿 (di-geut)",
+      "romanization": "di-geut",
+      "soundDescription": "Like \"d\" in door at start, like \"t\" at end",
+      "exampleWord": "다리",
+      "exampleRoman": "dari",
+      "exampleMeaning": "Bridge / Leg",
+      "iconEmoji": "🌉"
+    },
+    {
+      "letter": "ㄹ",
+      "name": "리을 (ri-eul)",
+      "romanization": "ri-eul",
+      "soundDescription": "Like a soft tapped \"r\" or light \"l\"",
+      "exampleWord": "라디오",
+      "exampleRoman": "radio",
+      "exampleMeaning": "Radio",
+      "iconEmoji": "📻"
+    },
+    {
+      "letter": "ㅁ",
+      "name": "미음 (mi-eum)",
+      "romanization": "mi-eum",
+      "soundDescription": "Like \"m\" in moon",
+      "exampleWord": "모자",
+      "exampleRoman": "moja",
+      "exampleMeaning": "Hat",
+      "iconEmoji": "🧢"
+    },
+    {
+      "letter": "ㅂ",
+      "name": "비읍 (bi-eup)",
+      "romanization": "bi-eup",
+      "soundDescription": "Like \"b\" in bed at start, soft \"p\" at end",
+      "exampleWord": "바나나",
+      "exampleRoman": "banana",
+      "exampleMeaning": "Banana",
+      "iconEmoji": "🍌"
+    },
+    {
+      "letter": "ㅅ",
+      "name": "시옷 (si-ot)",
+      "romanization": "si-ot",
+      "soundDescription": "Like \"s\" in sun (sounds like \"sh\" before \"i\")",
+      "exampleWord": "사자",
+      "exampleRoman": "saja",
+      "exampleMeaning": "Lion",
+      "iconEmoji": "🦁"
+    },
+    {
+      "letter": "ㅇ",
+      "name": "이응 (i-eung)",
+      "romanization": "i-eung",
+      "soundDescription": "Silent at start of syllable; \"ng\" at bottom (받침)",
+      "exampleWord": "아이",
+      "exampleRoman": "ai",
+      "exampleMeaning": "Child",
+      "iconEmoji": "👶"
+    },
+    {
+      "letter": "ㅈ",
+      "name": "지읒 (ji-eut)",
+      "romanization": "ji-eut",
+      "soundDescription": "Like \"j\" in joy",
+      "exampleWord": "지도",
+      "exampleRoman": "jido",
+      "exampleMeaning": "Map",
+      "iconEmoji": "🗺️"
+    },
+    {
+      "letter": "ㅊ",
+      "name": "치읓 (chi-eut)",
+      "romanization": "chi-eut",
+      "soundDescription": "Aspirated \"ch\" like in charm",
+      "exampleWord": "치마",
+      "exampleRoman": "chima",
+      "exampleMeaning": "Skirt",
+      "iconEmoji": "👗"
+    },
+    {
+      "letter": "ㅋ",
+      "name": "키읔 (ki-euk)",
+      "romanization": "ki-euk",
+      "soundDescription": "Strong aspirated \"k\" with a puff of air",
+      "exampleWord": "코끼리",
+      "exampleRoman": "kokkiri",
+      "exampleMeaning": "Elephant",
+      "iconEmoji": "🐘"
+    },
+    {
+      "letter": "ㅌ",
+      "name": "티읕 (ti-eut)",
+      "romanization": "ti-eut",
+      "soundDescription": "Strong aspirated \"t\" like in two",
+      "exampleWord": "토끼",
+      "exampleRoman": "tokki",
+      "exampleMeaning": "Rabbit",
+      "iconEmoji": "🐰"
+    },
+    {
+      "letter": "ㅍ",
+      "name": "피읖 (pi-eup)",
+      "romanization": "pi-eup",
+      "soundDescription": "Strong aspirated \"p\" like in party",
+      "exampleWord": "포도",
+      "exampleRoman": "podo",
+      "exampleMeaning": "Grapes",
+      "iconEmoji": "🍇"
+    },
+    {
+      "letter": "ㅎ",
+      "name": "히읗 (hi-eut)",
+      "romanization": "hi-eut",
+      "soundDescription": "Like \"h\" in house",
+      "exampleWord": "하마",
+      "exampleRoman": "hama",
+      "exampleMeaning": "Hippo",
+      "iconEmoji": "🦛"
+    }
+  ],
+  "vowels": [
+    {
+      "letter": "ㅏ",
+      "name": "아 (A)",
+      "romanization": "a",
+      "soundDescription": "Like \"a\" in father",
+      "exampleWord": "아버지",
+      "exampleRoman": "abeoji",
+      "exampleMeaning": "Father",
+      "iconEmoji": "👨"
+    },
+    {
+      "letter": "ㅑ",
+      "name": "야 (Ya)",
+      "romanization": "ya",
+      "soundDescription": "Like \"ya\" in yard",
+      "exampleWord": "야구",
+      "exampleRoman": "yagu",
+      "exampleMeaning": "Baseball",
+      "iconEmoji": "⚾"
+    },
+    {
+      "letter": "ㅓ",
+      "name": "어 (Eo)",
+      "romanization": "eo",
+      "soundDescription": "Open vowel like \"u\" in cup or \"o\" in son",
+      "exampleWord": "어머니",
+      "exampleRoman": "eomeoni",
+      "exampleMeaning": "Mother",
+      "iconEmoji": "👩"
+    },
+    {
+      "letter": "ㅕ",
+      "name": "여 (Yeo)",
+      "romanization": "yeo",
+      "soundDescription": "Like \"yo\" in young",
+      "exampleWord": "여우",
+      "exampleRoman": "yeou",
+      "exampleMeaning": "Fox",
+      "iconEmoji": "🦊"
+    },
+    {
+      "letter": "ㅗ",
+      "name": "오 (O)",
+      "romanization": "o",
+      "soundDescription": "Round \"o\" like in home",
+      "exampleWord": "오이",
+      "exampleRoman": "oi",
+      "exampleMeaning": "Cucumber",
+      "iconEmoji": "🥒"
+    },
+    {
+      "letter": "ㅛ",
+      "name": "요 (Yo)",
+      "romanization": "yo",
+      "soundDescription": "Like \"yo\" in yo-yo",
+      "exampleWord": "요리",
+      "exampleRoman": "yori",
+      "exampleMeaning": "Cooking",
+      "iconEmoji": "🍳"
+    },
+    {
+      "letter": "ㅜ",
+      "name": "우 (U)",
+      "romanization": "u",
+      "soundDescription": "Round \"oo\" like in moon",
+      "exampleWord": "우유",
+      "exampleRoman": "uyu",
+      "exampleMeaning": "Milk",
+      "iconEmoji": "🥛"
+    },
+    {
+      "letter": "ㅠ",
+      "name": "유 (Yu)",
+      "romanization": "yu",
+      "soundDescription": "Like \"you\" in youth",
+      "exampleWord": "유리",
+      "exampleRoman": "yuri",
+      "exampleMeaning": "Glass",
+      "iconEmoji": "🪟"
+    },
+    {
+      "letter": "ㅡ",
+      "name": "으 (Eu)",
+      "romanization": "eu",
+      "soundDescription": "Horizontal mouth sound, like \"oo\" in good",
+      "exampleWord": "으뜸",
+      "exampleRoman": "eutteum",
+      "exampleMeaning": "First / Best",
+      "iconEmoji": "🥇"
+    },
+    {
+      "letter": "ㅣ",
+      "name": "이 (I)",
+      "romanization": "i",
+      "soundDescription": "Like \"ee\" in meet",
+      "exampleWord": "이마",
+      "exampleRoman": "ima",
+      "exampleMeaning": "Forehead",
+      "iconEmoji": "🙂"
+    }
+  ],
+  "doubleConsonants": [
+    {
+      "letter": "ㄲ",
+      "name": "쌍기역 (ssang-gi-yeok)",
+      "romanization": "ssang-gi-yeok",
+      "soundDescription": "Tense \"k\" sound without air puff, sharp & crisp",
+      "exampleWord": "꼬리",
+      "exampleRoman": "kkori",
+      "exampleMeaning": "Tail",
+      "iconEmoji": "🐈"
+    },
+    {
+      "letter": "ㄸ",
+      "name": "쌍디귿 (ssang-di-geut)",
+      "romanization": "ssang-di-geut",
+      "soundDescription": "Tense \"t\" sound, sharp and punchy",
+      "exampleWord": "떡",
+      "exampleRoman": "tteok",
+      "exampleMeaning": "Rice cake",
+      "iconEmoji": "🍡"
+    },
+    {
+      "letter": "ㅃ",
+      "name": "쌍비읍 (ssang-bi-eup)",
+      "romanization": "ssang-bi-eup",
+      "soundDescription": "Tense \"p\" sound like in spy (no aspiration)",
+      "exampleWord": "빵",
+      "exampleRoman": "ppang",
+      "exampleMeaning": "Bread",
+      "iconEmoji": "🍞"
+    },
+    {
+      "letter": "ㅆ",
+      "name": "쌍시옷 (ssang-si-ot)",
+      "romanization": "ssang-si-ot",
+      "soundDescription": "Tense hiss \"s\" sound, held tight",
+      "exampleWord": "쌀",
+      "exampleRoman": "ssal",
+      "exampleMeaning": "Rice (uncooked)",
+      "iconEmoji": "🍚"
+    },
+    {
+      "letter": "ㅉ",
+      "name": "쌍지읒 (ssang-ji-eut)",
+      "romanization": "ssang-ji-eut",
+      "soundDescription": "Tense \"j/ch\" sound, crisp & stressed",
+      "exampleWord": "찌개",
+      "exampleRoman": "jjigae",
+      "exampleMeaning": "Stew",
+      "iconEmoji": "🍲"
+    }
+  ],
+  "compoundVowels": [
+    {
+      "letter": "ㅐ",
+      "name": "애 (Ae)",
+      "romanization": "ae",
+      "soundDescription": "Like \"e\" in bed or \"ai\" in rain (ㅏ + ㅣ)",
+      "exampleWord": "개",
+      "exampleRoman": "gae",
+      "exampleMeaning": "Dog",
+      "iconEmoji": "🐕"
+    },
+    {
+      "letter": "ㅒ",
+      "name": "얘 (Yae)",
+      "romanization": "yae",
+      "soundDescription": "Like \"ye\" in yes (ㅑ + ㅣ)",
+      "exampleWord": "얘기",
+      "exampleRoman": "yaegi",
+      "exampleMeaning": "Story / Chat",
+      "iconEmoji": "💬"
+    },
+    {
+      "letter": "ㅔ",
+      "name": "에 (E)",
+      "romanization": "e",
+      "soundDescription": "Like \"e\" in pen (ㅓ + ㅣ)",
+      "exampleWord": "새",
+      "exampleRoman": "sae",
+      "exampleMeaning": "Bird",
+      "iconEmoji": "🕊️"
+    },
+    {
+      "letter": "ㅖ",
+      "name": "예 (Ye)",
+      "romanization": "ye",
+      "soundDescription": "Like \"ye\" in yet (ㅕ + ㅣ)",
+      "exampleWord": "시계",
+      "exampleRoman": "sigye",
+      "exampleMeaning": "Clock / Watch",
+      "iconEmoji": "⌚"
+    },
+    {
+      "letter": "ㅘ",
+      "name": "와 (Wa)",
+      "romanization": "wa",
+      "soundDescription": "Like \"wa\" in water (ㅗ + ㅏ)",
+      "exampleWord": "사과",
+      "exampleRoman": "sagwa",
+      "exampleMeaning": "Apple",
+      "iconEmoji": "🍎"
+    },
+    {
+      "letter": "ㅙ",
+      "name": "왜 (Wae)",
+      "romanization": "wae",
+      "soundDescription": "Like \"we\" in wet (ㅗ + ㅐ)",
+      "exampleWord": "돼지",
+      "exampleRoman": "dwaeji",
+      "exampleMeaning": "Pig",
+      "iconEmoji": "🐷"
+    },
+    {
+      "letter": "ㅚ",
+      "name": "외 (Oe)",
+      "romanization": "oe",
+      "soundDescription": "Sounds like \"we\" in web (ㅗ + ㅣ)",
+      "exampleWord": "회사",
+      "exampleRoman": "hoesa",
+      "exampleMeaning": "Company",
+      "iconEmoji": "🏢"
+    },
+    {
+      "letter": "ㅝ",
+      "name": "워 (Wo)",
+      "romanization": "wo",
+      "soundDescription": "Like \"wo\" in won (ㅜ + ㅓ)",
+      "exampleWord": "원",
+      "exampleRoman": "won",
+      "exampleMeaning": "Won (Currency) / Circle",
+      "iconEmoji": "🪙"
+    },
+    {
+      "letter": "ㅞ",
+      "name": "웨 (We)",
+      "romanization": "we",
+      "soundDescription": "Like \"we\" in wedding (ㅜ + ㅔ)",
+      "exampleWord": "웨이터",
+      "exampleRoman": "weiteo",
+      "exampleMeaning": "Waiter",
+      "iconEmoji": "🤵"
+    },
+    {
+      "letter": "ㅟ",
+      "name": "위 (Wi)",
+      "romanization": "wi",
+      "soundDescription": "Like \"wee\" in week (ㅜ + ㅣ)",
+      "exampleWord": "귀",
+      "exampleRoman": "gwi",
+      "exampleMeaning": "Ear",
+      "iconEmoji": "👂"
+    },
+    {
+      "letter": "ㅢ",
+      "name": "의 (Ui)",
+      "romanization": "ui",
+      "soundDescription": "Glide from \"eu\" to \"ee\" (ㅡ + ㅣ)",
+      "exampleWord": "의사",
+      "exampleRoman": "uisa",
+      "exampleMeaning": "Doctor",
+      "iconEmoji": "🩺"
+    }
+  ],
+  "batchim": [
+    {
+      "letter": "ㄱ",
+      "name": "기역 받침 (Giyeok Batchim)",
+      "romanization": "k",
+      "soundDescription": "Unreleased \"k\" sound at the end of a syllable",
+      "exampleWord": "책",
+      "exampleRoman": "chaek",
+      "exampleMeaning": "Book",
+      "iconEmoji": "📖"
+    },
+    {
+      "letter": "ㄴ",
+      "name": "니은 받침 (Nieun Batchim)",
+      "romanization": "n",
+      "soundDescription": "Like \"n\" in son",
+      "exampleWord": "눈",
+      "exampleRoman": "nun",
+      "exampleMeaning": "Eye / Snow",
+      "iconEmoji": "👁️"
+    },
+    {
+      "letter": "ㄷ",
+      "name": "디귿 받침 (Digeut Batchim)",
+      "romanization": "t",
+      "soundDescription": "Unreleased \"t\" sound at the end",
+      "exampleWord": "숟가락",
+      "exampleRoman": "sutgarak",
+      "exampleMeaning": "Spoon",
+      "iconEmoji": "🥄"
+    },
+    {
+      "letter": "ㄹ",
+      "name": "리을 받침 (Rieul Batchim)",
+      "romanization": "l",
+      "soundDescription": "Light \"l\" sound like in feel",
+      "exampleWord": "달",
+      "exampleRoman": "dal",
+      "exampleMeaning": "Moon",
+      "iconEmoji": "🌙"
+    },
+    {
+      "letter": "ㅁ",
+      "name": "미음 받침 (Mieum Batchim)",
+      "romanization": "m",
+      "soundDescription": "Lips closed \"m\" sound like in room",
+      "exampleWord": "밤",
+      "exampleRoman": "bam",
+      "exampleMeaning": "Night / Chestnut",
+      "iconEmoji": "🌰"
+    },
+    {
+      "letter": "ㅂ",
+      "name": "비읍 받침 (Bieup Batchim)",
+      "romanization": "p",
+      "soundDescription": "Unreleased \"p\" sound with lips closed",
+      "exampleWord": "집",
+      "exampleRoman": "jip",
+      "exampleMeaning": "House",
+      "iconEmoji": "🏠"
+    },
+    {
+      "letter": "ㅅ",
+      "name": "시옷 받침 (Siot Batchim)",
+      "romanization": "t",
+      "soundDescription": "Pronounced as unreleased \"t\" at the end",
+      "exampleWord": "옷",
+      "exampleRoman": "ot",
+      "exampleMeaning": "Clothes",
+      "iconEmoji": "👕"
+    },
+    {
+      "letter": "ㅇ",
+      "name": "이응 받침 (Ieung Batchim)",
+      "romanization": "ng",
+      "soundDescription": "Nasal \"ng\" sound like in song",
+      "exampleWord": "공",
+      "exampleRoman": "gong",
+      "exampleMeaning": "Ball",
+      "iconEmoji": "⚽"
+    },
+    {
+      "letter": "ㅈ",
+      "name": "지읒 받침 (Jieut Batchim)",
+      "romanization": "t",
+      "soundDescription": "Pronounced as unreleased \"t\" at the end",
+      "exampleWord": "낮",
+      "exampleRoman": "nat",
+      "exampleMeaning": "Daytime",
+      "iconEmoji": "☀️"
+    },
+    {
+      "letter": "ㅊ",
+      "name": "치읓 받침 (Chieut Batchim)",
+      "romanization": "t",
+      "soundDescription": "Pronounced as unreleased \"t\" at the end",
+      "exampleWord": "꽃",
+      "exampleRoman": "kkot",
+      "exampleMeaning": "Flower",
+      "iconEmoji": "🌸"
+    },
+    {
+      "letter": "ㅋ",
+      "name": "키읔 받침 (Kieuk Batchim)",
+      "romanization": "k",
+      "soundDescription": "Pronounced as unreleased \"k\" at the end",
+      "exampleWord": "부엌",
+      "exampleRoman": "bueok",
+      "exampleMeaning": "Kitchen",
+      "iconEmoji": "🍳"
+    },
+    {
+      "letter": "ㅌ",
+      "name": "티읕 받침 (Tieut Batchim)",
+      "romanization": "t",
+      "soundDescription": "Pronounced as unreleased \"t\" at the end",
+      "exampleWord": "끝",
+      "exampleRoman": "kkeut",
+      "exampleMeaning": "End",
+      "iconEmoji": "🏁"
+    },
+    {
+      "letter": "ㅍ",
+      "name": "피읖 받침 (Pieup Batchim)",
+      "romanization": "p",
+      "soundDescription": "Pronounced as unreleased \"p\" at the end",
+      "exampleWord": "숲",
+      "exampleRoman": "sup",
+      "exampleMeaning": "Forest",
+      "iconEmoji": "🌲"
+    },
+    {
+      "letter": "ㅎ",
+      "name": "히읗 받침 (Hieut Batchim)",
+      "romanization": "t / silent",
+      "soundDescription": "Unreleased \"t\" before pause, or aspirates following consonant",
+      "exampleWord": "좋다",
+      "exampleRoman": "jota",
+      "exampleMeaning": "Good",
+      "iconEmoji": "👍"
+    },
+    {
+      "letter": "ㅆ",
+      "name": "쌍시옷 받침 (Ssang-siot Batchim)",
+      "romanization": "t",
+      "soundDescription": "Pronounced as unreleased \"t\" (e.g. past tense marker)",
+      "exampleWord": "있다",
+      "exampleRoman": "itta",
+      "exampleMeaning": "To have / exist",
+      "iconEmoji": "✨"
+    }
+  ]
+}
